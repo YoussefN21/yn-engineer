@@ -1,7 +1,7 @@
 ---
 date: 2026-12-22
 pillar: B — build story
-status: draft   # draft → approved → posted
+status: postponed   # draft → approved → posted; postponed 2026-12-29: Youssef posted about this machine recently, reuse later with a new angle
 media:
   - assets/images/build/pediatric-leg-press-cad.jpg
   - assets/images/build/pediatric-leg-press-real.jpg
